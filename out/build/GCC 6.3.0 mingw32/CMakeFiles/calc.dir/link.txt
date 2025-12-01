@@ -1,0 +1,2 @@
+C:\MinGW\bin\ar.exe qc libcalc.a CMakeFiles/calc.dir/src/calculator.cpp.obj
+C:\MinGW\bin\ranlib.exe libcalc.a
